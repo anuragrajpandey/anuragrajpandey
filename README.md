@@ -56,13 +56,13 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
       <p>A Windows IPTV player focused on a clean desktop viewing experience, playlist support and playback features.</p>
       <a href="https://github.com/anuragrajpandey/EliteStocksTV-Player">View repository →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📱 EliteStocks TV+</h3>
       <p>A TV-first IPTV player for Android TV, built with Kotlin, Jetpack Compose, Room, Hilt and Media3.</p>
       <a href="https://github.com/anuragrajpandey/EliteStocks-TV-Plus">View repository →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🗺️ CrisisMap</h3>
       <p>An incident and relief intelligence frontend prototype with an interactive map dashboard and reporting experience.</p>
