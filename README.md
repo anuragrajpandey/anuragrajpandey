@@ -1,179 +1,143 @@
-&#x20;\<!-- Profile README for anuragrajpandey -->
+<!-- Profile README for anuragrajpandey -->
 
-\<!-- ANIMATED HEADER -->
+<div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,55:171d26,100:d69a32&height=220&section=header&text=Anurag%20Raj%20Pandey&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descSize=14&descAlignY=59&animation=fadeIn" width="100%" alt="Anurag Raj Pandey profile banner" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100\:d99b32&height=200&section=header&text=Anurag%20Raj%20Pandey&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Entrepreneur&descSize=17&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0d1117,50:161b22,100\:d99b32\&height=200\&section=header\&text=Anurag%20Raj%20Pandey\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&desc=Developer%20%7C%20Builder%20%7C%20Entrepreneur\&descSize=17\&descAlignY=58\&animation=fadeIn)" width="100%" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=850&color=D69A32&center=true&vCenter=true&width=720&lines=I+turn+ideas+into+working+products.;Building+software+for+real-world+problems.;Exploring+web%2C+desktop+%26+Android+development.;Learning+by+building.+Improving+every+day." alt="Animated introduction" />
+</a>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=900&color=E3A33B&center=true&vCenter=true&width=600&lines=Building+digital+products+%F0%9F%9A%80;Exploring+software+%26+AI+%F0%9F%A4%96;Turning+ideas+into+real+products+%E2%9C%A8;Always+learning.+Always+building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=2500\&pause=900\&color=E3A33B\&center=true\&vCenter=true\&width=600\&lines=Building+digital+products+%F0%9F%9A%80;Exploring+software+%26+AI+%F0%9F%A4%96;Turning+ideas+into+real+products+%E2%9C%A8;Always+learning.+Always+building)." alt="Typing SVG" />
-\</a>
+<br/>
 
-\<br/>
+<a href="https://github.com/anuragrajpandey"><img src="https://img.shields.io/badge/GitHub-Profile-171d26?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://madekit.in/"><img src="https://img.shields.io/badge/MadeKit-Digital%20Products-D69A32?style=for-the-badge&logo=vercel&logoColor=white" alt="MadeKit"/></a>
+<a href="https://elitestocks.in/"><img src="https://img.shields.io/badge/EliteStocks-Technology-171d26?style=for-the-badge" alt="EliteStocks"/></a>
 
+<br/><br/>
 
-\
+<img src="https://komarev.com/ghpvc/?username=anuragrajpandey&style=for-the-badge&color=D69A32&label=PROFILE+VIEWS" alt="Profile views"/>
 
-
-
-
-\</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm **Anurag Raj Pandey**, a BCA student at GLA University, India, passionate about technology, software development and building digital products.
-
-I enjoy taking ideas from concept to reality, experimenting with new technologies and creating products that solve practical problems.
-
-- 🎓 Pursuing Bachelor of Computer Applications (BCA).
-- 🚀 Building digital products and software applications.
-- 💻 Exploring application development and modern web technologies.
-- 🤖 Interested in Artificial Intelligence and emerging technologies.
-- 📈 Interested in product management, business and entrepreneurship.
-- 🌱 Constantly learning, experimenting and improving.
-
-**My philosophy:** Learn by building. Improve by experimenting.
+</div>
 
 ---
 
-## 🛠️ Technologies & Tools
+## About
 
-\<div align="center">
+I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy building software, experimenting with technology, and turning ideas into useful digital products.
 
-### Languages & Development
+- 🎓 Studying Bachelor of Computer Applications.
+- 🧩 Building web, desktop and Android applications.
+- 🚀 Interested in product development and entrepreneurship.
+- 🤖 Exploring AI and emerging technologies.
+- 🤝 Interested in customer experience, business and practical problem-solving.
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,python,java,kotlin,dart](https://skillicons.dev/icons?i=html,css,js,ts,python,java,kotlin,dart)" />
+> **Build with curiosity. Ship with purpose. Keep improving.**
 
-### Frameworks & Platforms
+## Tech I Work With
 
-\<img src="[https://skillicons.dev/icons?i=react,nodejs,flutter,androidstudio](https://skillicons.dev/icons?i=react,nodejs,flutter,androidstudio)" />
+<div align="center">
 
-### Tools & Workflow
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,java,kotlin,tauri,nodejs,git,github,vscode&perline=7" alt="Technology icons"/>
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,firebase](https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,firebase)" />
+</div>
 
-\</div>
-
----
-
-## 🚀 Featured Projects
-
-\<table> \<tr> \<td width="50%" valign="top">
-
-### 📺 EliteStocks TV
-
-A digital entertainment product focused on IPTV streaming and cross-device experiences.
-
-**Focus:** Product development, streaming applications and customer experience.
-
-[Explore Repository](https://github.com/anuragrajpandey/EliteStocks-TV-Plus)
-
-\</td> \<td width="50%" valign="top">
-
-### 📱 EliteStocksOne
-
-A premium IPTV player project designed for multiple platforms, with a focus on modern playback experiences.
-
-**Focus:** Application development and media technology.
-
-[Explore Repository](https://github.com/anuragrajpandey/EliteStocksOne)
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-### 🖥️ ynoTV
-
-A modern open-source Windows IPTV player with Stremio and Nuvio integrations.
-
-**Focus:** Desktop software and TypeScript.
-
-[Explore Repository](https://github.com/anuragrajpandey/ynotv)
-
-\</td> \<td width="50%" valign="top">
-
-### 🌐 MadeKit
-
-A digital solutions and products brand focused on making technology accessible and meaningful.
-
-**Focus:** Digital products, tools, courses and business.
-
-[Visit Website](https://madekit.in/) · [Explore Repository](https://github.com/anuragrajpandey/MadeKit)
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-### 🗺️ CrisisMap
-
-A software project exploring mapping and crisis-related information.
-
-**Focus:** JavaScript and web application development.
-
-[Explore Repository](https://github.com/anuragrajpandey/CrisisMap)
-
-\</td> \<td width="50%" valign="top">
-
-### 📡 StreamVault IPTV
-
-An IPTV player project focused on television-first experiences.
-
-**Focus:** Android development and media applications.
-
-[Explore Repository](https://github.com/anuragrajpandey/StreamVault-IPTV)
-
-\</td> \</tr> \</table>
+<sub>Technologies represented across my public projects. This is a project stack overview, not a claim of equal proficiency in every tool.</sub>
 
 ---
 
-## 📊 GitHub Analytics
+## Selected Projects
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=anuragrajpandey&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d99b32&icon_color=d99b32&text_color=c9d1d9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=anuragrajpandey\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=d99b32\&icon_color=d99b32\&text_color=c9d1d9\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anuragrajpandey&layout=compact&hide_border=true&bg_color=0d1117&title_color=d99b32&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=anuragrajpandey\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=d99b32\&text_color=c9d1d9)" />
-
-\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=anuragrajpandey&theme=github-dark-blue&hide_border=true&background=0D1117&ring=D99B32&fire=D99B32&currStreakLabel=D99B32](https://streak-stats.demolab.com?user=anuragrajpandey\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=D99B32\&fire=D99B32\&currStreakLabel=D99B32)" />
-
-\</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📺 EliteStocks TV Player</h3>
+      <p>A Windows IPTV player focused on a clean desktop viewing experience, playlist support and playback features.</p>
+      <a href="https://github.com/anuragrajpandey/EliteStocksTV-Player">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ NEXAFI TV</h3>
+      <p>A Windows media-player project built with Tauri, React and TypeScript.</p>
+      <a href="https://github.com/anuragrajpandey/NEXAFI">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 EliteStocks TV+</h3>
+      <p>A TV-first IPTV player for Android TV, built with Kotlin, Jetpack Compose, Room, Hilt and Media3.</p>
+      <a href="https://github.com/anuragrajpandey/EliteStocks-TV-Plus">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗺️ CrisisMap</h3>
+      <p>An incident and relief intelligence frontend prototype with an interactive map dashboard and reporting experience.</p>
+      <a href="https://github.com/anuragrajpandey/CrisisMap">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 SmartTravel</h3>
+      <p>A native Android travel companion project with nearby discovery, travel information and trip-planning features.</p>
+      <a href="https://github.com/anuragrajpandey/SmartTravel">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛺 BrajRide</h3>
+      <p>A Braj-region transport platform concept for exploring routes, estimating fares and managing ride bookings.</p>
+      <a href="https://github.com/anuragrajpandey/BrajRide">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 MadeKit</h3>
+      <p>A digital products and solutions brand exploring useful tools, learning and technology-led experiences.</p>
+      <a href="https://madekit.in/">Visit MadeKit →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌨️ EliteStocks Typer</h3>
+      <p>A typing-focused software project in the EliteStocks product ecosystem.</p>
+      <a href="https://github.com/anuragrajpandey/EliteStocksTyper">View repository →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🏆 GitHub Trophies
+## GitHub Overview
 
-\<div align="center">
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anuragrajpandey&show_icons=true&hide_border=true&bg_color=0b0f14&title_color=D69A32&icon_color=D69A32&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragrajpandey&layout=compact&hide_border=true&bg_color=0b0f14&title_color=D69A32&text_color=c9d1d9" alt="Most used languages"/>
+</div>
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=anuragrajpandey&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6](https://github-profile-trophy.vercel.app/?username=anuragrajpandey\&theme=onestar\&no-frame=true\&no-bg=true\&margin-w=8\&column=6)" width="100%" />
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=anuragrajpandey&hide_border=true&background=0b0f14&ring=D69A32&fire=D69A32&currStreakLabel=D69A32&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak"/>
+</div>
 
-\</div>
+## Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/anuragrajpandey/anuragrajpandey/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%"/>
+</div>
+
+## GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=anuragrajpandey&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies" width="100%"/>
+</div>
 
 ---
 
-## 🐍 Contribution Activity
+## Find Me
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/anuragrajpandey/anuragrajpandey/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/anuragrajpandey/anuragrajpandey/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation" />
+<a href="https://github.com/anuragrajpandey"><img src="https://img.shields.io/badge/GitHub-Follow-171d26?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://madekit.in/"><img src="https://img.shields.io/badge/MadeKit-Explore-D69A32?style=for-the-badge" alt="MadeKit"/></a>
+<a href="https://elitestocks.in/"><img src="https://img.shields.io/badge/EliteStocks-Explore-171d26?style=for-the-badge" alt="EliteStocks"/></a>
 
-\</div>
+<br/><br/>
 
----
+**Thanks for stopping by. Have a great day!** ✨
 
-## 🤝 Let's Connect
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,50:171d26,100:D69A32&height=120&section=footer" width="100%" alt="Footer banner"/>
 
-\<div align="center">
-
-I'm always interested in technology, interesting projects and new opportunities.
-
-\<a href="[https://github.com/anuragrajpandey](https://github.com/anuragrajpandey)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://madekit.in/](https://madekit.in/)"> \<img src="[https://img.shields.io/badge/MadeKit-Digital%20Products-d99b32?style=for-the-badge](https://img.shields.io/badge/MadeKit-Digital%20Products-d99b32?style=for-the-badge)" /> \</a> \<a href="[https://elitestocks.in/](https://elitestocks.in/)"> \<img src="[https://img.shields.io/badge/EliteStocks-Technology-orange?style=for-the-badge](https://img.shields.io/badge/EliteStocks-Technology-orange?style=for-the-badge)" /> \</a>
-
-\<br/>\<br/>
-
-**Thanks for visiting my profile! ⭐**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:d99b32,50:161b22,100:0d1117&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:d99b32,50:161b22,100:0d1117\&height=110\&section=footer)" width="100%" />
-
-\</div>
-
+</div>
