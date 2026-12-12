@@ -11,6 +11,7 @@
 <br/>
 
 <a href="https://github.com/anuragrajpandey"><img src="https://img.shields.io/badge/GitHub-Profile-171d26?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/anuragrajpandey/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://madekit.in/"><img src="https://img.shields.io/badge/MadeKit-Digital%20Products-D69A32?style=for-the-badge&logo=vercel&logoColor=white" alt="MadeKit"/></a>
 <a href="https://elitestocks.in/"><img src="https://img.shields.io/badge/EliteStocks-Technology-171d26?style=for-the-badge" alt="EliteStocks"/></a>
 
@@ -55,11 +56,6 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
       <p>A Windows IPTV player focused on a clean desktop viewing experience, playlist support and playback features.</p>
       <a href="https://github.com/anuragrajpandey/EliteStocksTV-Player">View repository →</a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ NEXAFI TV</h3>
-      <p>A Windows media-player project built with Tauri, React and TypeScript.</p>
-      <a href="https://github.com/anuragrajpandey/NEXAFI">View repository →</a>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
@@ -94,7 +90,7 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
     <td width="50%" valign="top">
       <h3>⌨️ EliteStocks Typer</h3>
       <p>A typing-focused software project in the EliteStocks product ecosystem.</p>
-      <a href="https://github.com/anuragrajpandey/EliteStocksTyper">View repository →</a>
+      <a href="https://typer.elitestocks.in/">Visit EliteStocks Typer →</a>
     </td>
   </tr>
 </table>
@@ -115,13 +111,15 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anuragrajpandey/anuragrajpandey/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%"/>
+  <a href="https://github.com/anuragrajpandey?tab=overview&from=2023-08-19&to=2026-12-31">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=anuragrajpandey&bg_color=0b0f14&color=D69A32&line=D69A32&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
+  </a>
 </div>
 
 ## GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anuragrajpandey&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies" width="100%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=anuragrajpandey&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies" width="100%"/>
 </div>
 
 ---
@@ -131,6 +129,7 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
 <div align="center">
 
 <a href="https://github.com/anuragrajpandey"><img src="https://img.shields.io/badge/GitHub-Follow-171d26?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/anuragrajpandey/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
 <a href="https://madekit.in/"><img src="https://img.shields.io/badge/MadeKit-Explore-D69A32?style=for-the-badge" alt="MadeKit"/></a>
 <a href="https://elitestocks.in/"><img src="https://img.shields.io/badge/EliteStocks-Explore-171d26?style=for-the-badge" alt="EliteStocks"/></a>
 
