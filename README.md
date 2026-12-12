@@ -68,26 +68,26 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
       <p>An incident and relief intelligence frontend prototype with an interactive map dashboard and reporting experience.</p>
       <a href="https://github.com/anuragrajpandey/CrisisMap">View repository →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🧭 SmartTravel</h3>
       <p>A native Android travel companion project with nearby discovery, travel information and trip-planning features.</p>
       <a href="https://github.com/anuragrajpandey/SmartTravel">View repository →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🛺 BrajRide</h3>
       <p>A Braj-region transport platform concept for exploring routes, estimating fares and managing ride bookings.</p>
       <a href="https://github.com/anuragrajpandey/BrajRide">View repository →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🌐 MadeKit</h3>
       <p>A digital products and solutions brand exploring useful tools, learning and technology-led experiences.</p>
       <a href="https://madekit.in/">Visit MadeKit →</a>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>⌨️ EliteStocks Typer</h3>
       <p>A typing-focused software project in the EliteStocks product ecosystem.</p>
       <a href="https://typer.elitestocks.in/">Visit EliteStocks Typer →</a>
@@ -100,8 +100,8 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
 ## GitHub Overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anuragrajpandey&show_icons=true&hide_border=true&bg_color=0b0f14&title_color=D69A32&icon_color=D69A32&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragrajpandey&layout=compact&hide_border=true&bg_color=0b0f14&title_color=D69A32&text_color=c9d1d9" alt="Most used languages"/>
+  <img height="165" src="https://gitshine.com/api?username=anuragrajpandey&show_icons=true&hide_border=true&bg_color=0b0f14&title_color=D69A32&icon_color=D69A32&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://gitshine.com/api/top-langs/?username=anuragrajpandey&layout=compact&hide_border=true&bg_color=0b0f14&title_color=D69A32&text_color=c9d1d9" alt="Most used languages"/>
 </div>
 
 <div align="center">
@@ -112,14 +112,14 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
 
 <div align="center">
   <a href="https://github.com/anuragrajpandey?tab=overview&from=2023-08-19&to=2026-12-31">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=anuragrajpandey&bg_color=0b0f14&color=D69A32&line=D69A32&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
+    <img src="https://gitshine.com/graph?username=anuragrajpandey&bg_color=0b0f14&color=D69A32&line=D69A32&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
   </a>
 </div>
 
 ## GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anuragrajpandey&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies" width="100%"/>
+  <img src="https://gitshine.com/trophy?username=anuragrajpandey&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies" width="100%"/>
 </div>
 
 ---
