@@ -87,10 +87,15 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>⌨️ EliteStocks Typer</h3>
       <p>A typing-focused software project in the EliteStocks product ecosystem.</p>
       <a href="https://typer.elitestocks.in/">Visit EliteStocks Typer →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✨ More Projects</h3>
+      <p>Explore more experiments, tools and open-source work across my GitHub repositories.</p>
+      <a href="https://github.com/anuragrajpandey?tab=repositories">Explore all repositories →</a>
     </td>
   </tr>
 </table>
@@ -111,15 +116,27 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
 ## Contribution Activity
 
 <div align="center">
-  <a href="https://github.com/anuragrajpandey?tab=overview&from=2023-08-19&to=2026-12-31">
-    <img src="https://gitshine.com/graph?username=anuragrajpandey&bg_color=0b0f14&color=D69A32&line=D69A32&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
-  </a>
+
+<a href="https://github.com/anuragrajpandey?tab=overview">
+  <img src="https://img.shields.io/badge/VIEW_GITHUB_CONTRIBUTIONS-D69A32?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contributions"/>
+</a>
+<a href="https://github.com/anuragrajpandey?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-171d26?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+</a>
+
 </div>
 
-## GitHub Trophies
+## GitHub Achievements
 
 <div align="center">
-  <img src="https://gitshine.com/trophy?username=anuragrajpandey&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies" width="100%"/>
+
+<a href="https://github.com/anuragrajpandey">
+  <img src="https://img.shields.io/badge/GITHUB_PROFILE-OPEN-171d26?style=for-the-badge&logo=github&logoColor=white" alt="Open GitHub profile"/>
+</a>
+<a href="https://github.com/anuragrajpandey?tab=achievements">
+  <img src="https://img.shields.io/badge/ACHIEVEMENTS-VIEW-D69A32?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub achievements"/>
+</a>
+
 </div>
 
 ---
