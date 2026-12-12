@@ -117,7 +117,7 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/2ea043/anuragrajpandey" alt="Anurag's GitHub contribution calendar" width="100%"/>
+<img src="https://camo.githubusercontent.com/589af5d060c69724a7d28f0cc1de77f8e75fe3ff13d84f08070ba95ae50df5b6/68747470733a2f2f70726f66696c652d726561646d652d67656e657261746f722e636f6d2f6173736574732f736e616b652e737667" alt="Animated GitHub contribution snake" width="100%"/>
 
 </div>
 
