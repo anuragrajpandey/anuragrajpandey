@@ -117,12 +117,7 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
 
 <div align="center">
 
-<a href="https://github.com/anuragrajpandey?tab=overview">
-  <img src="https://img.shields.io/badge/VIEW_GITHUB_CONTRIBUTIONS-D69A32?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contributions"/>
-</a>
-<a href="https://github.com/anuragrajpandey?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-171d26?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-</a>
+<img src="https://ghchart.rshah.org/2ea043/anuragrajpandey" alt="Anurag's GitHub contribution calendar" width="100%"/>
 
 </div>
 
@@ -145,10 +140,11 @@ I'm **Anurag Raj Pandey**, a BCA student at GLA University, India. I enjoy build
 
 <div align="center">
 
-<a href="https://github.com/anuragrajpandey"><img src="https://img.shields.io/badge/GitHub-Follow-171d26?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/anuragrajpandey/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://madekit.in/"><img src="https://img.shields.io/badge/MadeKit-Explore-D69A32?style=for-the-badge" alt="MadeKit"/></a>
-<a href="https://elitestocks.in/"><img src="https://img.shields.io/badge/EliteStocks-Explore-171d26?style=for-the-badge" alt="EliteStocks"/></a>
+<a href="https://github.com/anuragrajpandey"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/anuragrajpandey/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://madekit.in/"><img src="https://img.shields.io/badge/MadeKit-Explore-D69A32?style=flat-square&logo=vercel&logoColor=white" alt="MadeKit"/></a>
+<a href="https://elitestocks.in/"><img src="https://img.shields.io/badge/EliteStocks-Explore-343A40?style=flat-square&logo=googlechrome&logoColor=white" alt="EliteStocks"/></a>
+<a href="https://typer.elitestocks.in/"><img src="https://img.shields.io/badge/EliteStocks_Typer-Visit-D69A32?style=flat-square&logo=keyboard&logoColor=white" alt="EliteStocks Typer"/></a>
 
 <br/><br/>
 
